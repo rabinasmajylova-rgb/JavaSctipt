@@ -1,0 +1,43 @@
+
+
+#card{
+  background: #3aa1c02e;
+  height: 400px;
+  margin-top: 40px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+}
+.cardText{
+    display: flex;
+    justify-content: space-between;
+    margin: 60px 0;
+
+}
+.amet{
+    display: flex;
+    justify-content: space-between;
+}
+.block{
+        display: flex;
+    align-items: flex-start; 
+    flex-direction: column;
+    gap: 30px;
+    
+
+}
+h3{
+    font-size: 18px;
+    color: #21243d;
+    font-weight: 300px;
+
+}
+blockTitly{
+    width: 300px;
+    height: 200px;
+    background: white;
+    padding: 40px 28px;
+    display: flex;
+
+}
